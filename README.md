@@ -84,6 +84,19 @@ classifications, reviewed classifications, orchestration notes) is — so you
 can read exactly what each agent produced and how the adversarial review
 revised labels.
 
+## Models
+
+| Stage | Model | Why |
+|-------|-------|-----|
+| Orchestrator tool calls (Agent 6 phase 1) | `claude-sonnet-4-5` | Needs reliable tool-use + long-context coordination |
+| Dataset web search (Agent 1) | `claude-sonnet-4-5` + `web_search_20250305` | Server-side search with citations |
+| Candidate extraction (Agent 4) | `claude-sonnet-4-5` | One pass over the transcript; quality matters more than speed |
+| Classification (Agent 5) | `claude-sonnet-4-5` | Few-shot grounded on the Agent 1 dataset |
+| Adversarial review (Agent 6 phase 2) | `claude-haiku-4-5` | Three role calls (challenger / defender / judge) per batch; fast and cheap |
+| Transcription (Agent 3) | `whisper-1` (OpenAI) | Only audio path needed |
+
+All model IDs are set in `src/config.py`; swap them out in one place.
+
 ## How the adversarial review works
 
 Agent 5 emits an initial label + rationale for every candidate. Agent 6 then
