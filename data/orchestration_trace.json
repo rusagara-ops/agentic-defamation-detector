@@ -1,0 +1,69 @@
+[
+  {
+    "tool": "run_agent1",
+    "status": "ok",
+    "output": {
+      "dataset_path": "data/dataset.json",
+      "count": 20,
+      "defamatory": 10,
+      "non_defamatory": 10,
+      "search_tool": "web_search_20250305"
+    }
+  },
+  {
+    "tool": "run_agent2",
+    "status": "ok",
+    "output": {
+      "source": "examples/Depp v. Heard.wav",
+      "output": "data/audio.wav",
+      "bytes": 26174354,
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "duration_seconds": 817.95
+    }
+  },
+  {
+    "tool": "run_agent3",
+    "status": "ok",
+    "output": {
+      "audio": "data/audio.wav",
+      "audio_size_mb": 24.96,
+      "model": "whisper-1",
+      "provenance": "fallback_transcript",
+      "fallback_source": "examples/transcript.txt",
+      "chars": 1580,
+      "transcript_path": "data/transcript.txt",
+      "note": "Audio is at the 25 MB Whisper upload boundary; the agent used the supplied fallback transcript for determinism."
+    }
+  },
+  {
+    "tool": "run_agent4",
+    "status": "ok",
+    "output": {
+      "candidates_path": "data/candidates.json",
+      "count": 10
+    }
+  },
+  {
+    "tool": "run_agent5",
+    "status": "ok",
+    "output": {
+      "initial_path": "data/initial_classifications.json",
+      "count": 10,
+      "defamatory": 4,
+      "non_defamatory": 6
+    }
+  },
+  {
+    "phase": "adversarial_review",
+    "rounds": 1,
+    "batched": true,
+    "reviewed_path": "data/reviewed_classifications.json",
+    "revisions": 2,
+    "revised_statements": [
+      "She's acting.",
+      "Mr. Depp is your victim, isn't he?"
+    ]
+  }
+]

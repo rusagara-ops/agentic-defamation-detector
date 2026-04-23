@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# Source audio is not committed (large binary, not required — the example
+# run's derived artifacts are in data/)
+data/audio.wav

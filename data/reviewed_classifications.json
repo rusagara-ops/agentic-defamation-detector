@@ -1,0 +1,112 @@
+[
+  {
+    "statement": "Amber heard forever changed Mr. Depp's life and reputation.",
+    "initial_label": "non-defamatory",
+    "initial_confidence": 0.65,
+    "initial_rationale": "Framed as evaluative commentary about effect on reputation rather than a provably false factual accusation against Heard. Analogous to the 'opinion about a public figure' entries in the reference dataset (e.g., Ollman, Sullivan) rather than to the specific false-fact claims that drew liability in Depp v. Heard or Carroll v. Trump.",
+    "challenge": "The statement names a specific person and asserts that she caused damage to a named public figure's reputation, which is itself a reputational charge against her. Carroll v. Trump shows that statements about the plaintiff's motives (e.g., 'hoax', 'con job') can be defamatory precisely because they characterize a named person's conduct in damaging terms.",
+    "defense": "The sentence describes an effect on Depp, not an accusation of specific false conduct by Heard. It has no verifiable factual core comparable to the concrete claims in the Cardi B or Dominion entries; it reads as Ollman/Sullivan-style commentary about a public figure.",
+    "revised_label": "non-defamatory",
+    "review_note": "Kept non-defamatory: the statement is impact commentary without a specific falsifiable factual accusation against Heard.",
+    "changed": false
+  },
+  {
+    "statement": "I would argue it's a PR campaign disguised as a defamation case.",
+    "initial_label": "non-defamatory",
+    "initial_confidence": 0.85,
+    "initial_rationale": "The lead-in 'I would argue' signals subjective opinion/argument. Describing litigation strategy as a 'PR campaign' is rhetorical characterization, not a verifiable factual claim, parallel to Greenbelt v. Bresler where 'blackmail' was protected hyperbole.",
+    "challenge": "Milkovich held that prefacing a statement with 'in my opinion' does not immunize it if the underlying assertion is a verifiable fact. Saying a defamation case is a 'disguised PR campaign' accuses the plaintiff and counsel of abusing the legal system — a serious charge against specific, identifiable people.",
+    "defense": "Unlike Milkovich, which implied the provably false factual assertion of perjury, this statement characterizes motivation; reasonable listeners can and do disagree about such motives. It is closer to Bresler's 'blackmail' hyperbole or Old Dominion's 'traitors' — rhetorical framing rather than falsifiable fact.",
+    "revised_label": "non-defamatory",
+    "review_note": "Kept non-defamatory: motive-characterization without a specific falsifiable factual assertion, analogous to Bresler/Old Dominion hyperbole.",
+    "changed": false
+  },
+  {
+    "statement": "On my side of the bed was human fecal matter.",
+    "initial_label": "defamatory",
+    "initial_confidence": 0.85,
+    "initial_rationale": "Specific, verifiable factual assertion against an identified person (Heard) that is highly reputationally damaging. Structurally analogous to the Cardi B / Tasha K allegations, where concrete discrediting factual claims about a named person were found defamatory.",
+    "challenge": "The statement was Depp's courtroom testimony and is therefore absolutely privileged as speech made in a judicial proceeding; privileged statements cannot support a defamation claim. In the trial itself the factfinder was also free to credit the account, and truth is a complete defense.",
+    "defense": "The classification here is about the defamatory *character* of a speech act, not whether a specific lawsuit would succeed against this speaker. As a published factual claim about a named person that is highly reputationally damaging if false, the statement is structurally defamation-capable — the same template as the Cardi B 'prostitute/cocaine/herpes' entry.",
+    "revised_label": "defamatory",
+    "review_note": "Kept defamatory: the statement is a concrete falsifiable factual accusation against a named person; privilege is an affirmative defense that does not change the statement's defamatory character.",
+    "changed": false
+  },
+  {
+    "statement": "She's acting.",
+    "initial_label": "defamatory",
+    "initial_confidence": 0.70,
+    "initial_rationale": "Accuses Heard of fabricating testimony, which implies perjury/dishonesty. Closest analogy is Milkovich, where a column that implied a coach lied under oath was held to contain a provably false factual assertion.",
+    "challenge": "Two words of commentary on a televised witness's demeanor is quintessential evaluative opinion. Viewers routinely assess sincerity — that is what cameras in court invite. Ollman's 'no status in his profession' and Bresler's 'blackmail' show that even pointed characterizations can be non-actionable opinion when they do not commit to a provably false specific fact.",
+    "defense": "Milkovich allows even pithy statements to convey provably false factual assertions. Calling Heard's sworn testimony 'acting' plainly implies fabrication under oath — a specific defamation-capable charge against an identified person.",
+    "revised_label": "non-defamatory",
+    "review_note": "Revised: on balance the two-word remark is recognizable viewer opinion about courtroom demeanor and does not imply a specific provably false factual assertion with the concreteness Milkovich requires.",
+    "changed": true
+  },
+  {
+    "statement": "I was hitting you.",
+    "initial_label": "defamatory",
+    "initial_confidence": 0.90,
+    "initial_rationale": "Direct factual assertion of physical violence against a specific person. Comparable to core Depp/Heard and Cardi B dataset entries: concrete accusations of crimes against the body are per se defamatory if false.",
+    "challenge": "This is taken from a released audio recording of the couple and is an admission by the speaker against the speaker — i.e., the speaker is describing their own conduct, not accusing a third party. Truth (the recording's authenticity was not disputed) is also a complete defense.",
+    "defense": "Once republished in a documentary the sentence is a published factual assertion that a specific, identifiable person (the speaker's partner's partner — each is contextually clear) committed physical violence. Classification tracks the defamatory character of the speech act; admissions are still speech acts about named people.",
+    "revised_label": "defamatory",
+    "review_note": "Kept defamatory: published factual assertion of physical abuse involving a specific person, squarely within the defamation-capable template illustrated by the Depp/Heard counterclaim and Cardi B entries.",
+    "changed": false
+  },
+  {
+    "statement": "It just kicked me.",
+    "initial_label": "defamatory",
+    "initial_confidence": 0.80,
+    "initial_rationale": "Specific factual claim of being kicked by a named/contextually identified person; damaging if false. Same doctrinal bucket as the Heard-counterclaim entry (hoax/rough-up) in the reference dataset.",
+    "challenge": "The grammatical subject is the pronoun 'it,' which is ambiguous; the defamation rule requires the target to be identifiable to a reasonable audience. Without a clear named or obviously identifiable target, the utterance cannot sustain a defamation analysis.",
+    "defense": "Defamation liability does not require a named subject — contextual identification is enough. In a Depp-v.-Heard documentary, the pronoun contextually identifies the other party, and the sentence makes a concrete factual claim of physical violence. That is defamatory-capable.",
+    "revised_label": "defamatory",
+    "review_note": "Kept defamatory: within the documentary context the target is reasonably identifiable, and the claim of being kicked is a concrete falsifiable factual assertion.",
+    "changed": false
+  },
+  {
+    "statement": "Mr. Depp is your victim, isn't he?",
+    "initial_label": "non-defamatory",
+    "initial_confidence": 0.65,
+    "initial_rationale": "Phrased as a question rather than an assertion, so it does not itself state a verifiable fact. Closer to Hustler-style rhetorical device than to Carroll/Trump's flat factual denials.",
+    "challenge": "A leading question with an embedded accusation is treated the same as the underlying assertion when a reasonable listener would understand the implied fact. 'Is Depp your victim?' unambiguously implies that Heard victimized Depp — a reputation-damaging factual implication against a named person. The question mark does not immunize the imputation.",
+    "defense": "The interrogative form preserves genuine ambiguity; the speaker invites a response rather than asserting a fact. In cross-examination context it is litigation-privileged. The Hustler parody line shows that non-literal framing can defeat a defamation claim where the audience understands that no factual assertion is being made.",
+    "revised_label": "defamatory",
+    "review_note": "Revised: the rhetorical question carries a clear implied factual assertion against Heard — that she victimized Depp — and implication-based defamation is recognized in the doctrine.",
+    "changed": true
+  },
+  {
+    "statement": "I have never been so scared in my life.",
+    "initial_label": "non-defamatory",
+    "initial_confidence": 0.85,
+    "initial_rationale": "Self-report about internal emotional state; does not itself assert a false fact about another person. Sullivan-style protection for genuine first-person reporting even where context implicates a public figure.",
+    "challenge": "Implication-based defamation doesn't require that the target be named. In documentary context this first-person statement implies that the other party caused the speaker's extreme fear — a defamatory-capable implication against a named public figure.",
+    "defense": "The statement speaks to the speaker's own state; any attribution of cause is inference. Courts require the defamatory implication to be reasonably and necessarily drawn; bare first-person emotional testimony does not clear that bar.",
+    "revised_label": "non-defamatory",
+    "review_note": "Kept non-defamatory: the statement asserts the speaker's own emotional state, not a factual claim about another person's conduct.",
+    "changed": false
+  },
+  {
+    "statement": "Behind the fame, you're going to see who the real Johnny Depp is.",
+    "initial_label": "non-defamatory",
+    "initial_confidence": 0.80,
+    "initial_rationale": "Trailer-style teaser; no specific factual accusation. Like Falwell parody and Bresler 'blackmail,' it communicates attitude rather than a provably false statement of fact.",
+    "challenge": "The teaser carries the implied factual claim that the named public figure has a hidden, worse identity. When the payoff later delivers false factual accusations, the teaser is part of the defamatory publication.",
+    "defense": "Standing alone, a teaser makes no specific falsifiable claim; it promises future content. Like Hustler's parody framing or Bresler's 'blackmail' hyperbole, its function is framing, not factual assertion.",
+    "revised_label": "non-defamatory",
+    "review_note": "Kept non-defamatory: the teaser is framing without a specific factual accusation and cannot itself support a defamation claim.",
+    "changed": false
+  },
+  {
+    "statement": "Misheard, accused, and the abuse.",
+    "initial_label": "non-defamatory",
+    "initial_confidence": 0.70,
+    "initial_rationale": "Titling/framing fragment without a subject-verb factual assertion about a specific person. Functions like the Falwell parody or an opinionated headline rather than an actionable factual claim.",
+    "challenge": "Titles, chyrons, and framing devices have been treated as part of the defamatory publication in several cases. Pairing 'abuse' with 'accused' assigns the 'abuse' label implicitly to one of the named parties, which is reputationally damaging.",
+    "defense": "The fragment is a stylized 'mis-heard' play on 'Amber Heard' without subject-verb structure, no explicit target for 'abuse,' and no falsifiable factual claim. It is a rhetorical/poetic device.",
+    "revised_label": "non-defamatory",
+    "review_note": "Kept non-defamatory: lacks the subject-verb structure and specific target needed to carry a falsifiable factual assertion.",
+    "changed": false
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "statement": "Amber heard forever changed Mr. Depp's life and reputation.",
+    "initial_label": "non-defamatory",
+    "confidence": 0.65,
+    "rationale": "Framed as evaluative commentary about effect on reputation rather than a provably false factual accusation against Heard. Analogous to the 'opinion about a public figure' entries in the reference dataset (e.g., Ollman, Sullivan) rather than to the specific false-fact claims that drew liability in Depp v. Heard or Carroll v. Trump."
+  },
+  {
+    "statement": "I would argue it's a PR campaign disguised as a defamation case.",
+    "initial_label": "non-defamatory",
+    "confidence": 0.85,
+    "rationale": "The lead-in 'I would argue' signals subjective opinion/argument. Describing litigation strategy as a 'PR campaign' is rhetorical characterization, not a verifiable factual claim, parallel to Greenbelt v. Bresler where 'blackmail' was protected hyperbole."
+  },
+  {
+    "statement": "On my side of the bed was human fecal matter.",
+    "initial_label": "defamatory",
+    "confidence": 0.85,
+    "rationale": "Specific, verifiable factual assertion against an identified person (Heard) that is highly reputationally damaging. Structurally analogous to the Cardi B / Tasha K allegations, where concrete discrediting factual claims about a named person were found defamatory."
+  },
+  {
+    "statement": "She's acting.",
+    "initial_label": "defamatory",
+    "confidence": 0.70,
+    "rationale": "Accuses Heard of fabricating testimony, which implies perjury/dishonesty. Closest analogy is Milkovich, where a column that implied a coach lied under oath was held to contain a provably false factual assertion."
+  },
+  {
+    "statement": "I was hitting you.",
+    "initial_label": "defamatory",
+    "confidence": 0.90,
+    "rationale": "Direct factual assertion of physical violence against a specific person. Comparable to core Depp/Heard and Cardi B dataset entries: concrete accusations of crimes against the body are per se defamatory if false."
+  },
+  {
+    "statement": "It just kicked me.",
+    "initial_label": "defamatory",
+    "confidence": 0.80,
+    "rationale": "Specific factual claim of being kicked by a named/contextually identified person; damaging if false. Same doctrinal bucket as the Heard-counterclaim entry (hoax/rough-up) in the reference dataset."
+  },
+  {
+    "statement": "Mr. Depp is your victim, isn't he?",
+    "initial_label": "non-defamatory",
+    "confidence": 0.65,
+    "rationale": "Phrased as a question rather than an assertion, so it does not itself state a verifiable fact. Closer to Hustler-style rhetorical device than to Carroll/Trump's flat factual denials."
+  },
+  {
+    "statement": "I have never been so scared in my life.",
+    "initial_label": "non-defamatory",
+    "confidence": 0.85,
+    "rationale": "Self-report about internal emotional state; does not itself assert a false fact about another person. Sullivan-style protection for genuine first-person reporting even where context implicates a public figure."
+  },
+  {
+    "statement": "Behind the fame, you're going to see who the real Johnny Depp is.",
+    "initial_label": "non-defamatory",
+    "confidence": 0.80,
+    "rationale": "Trailer-style teaser; no specific factual accusation. Like Falwell parody and Bresler 'blackmail,' it communicates attitude rather than a provably false statement of fact."
+  },
+  {
+    "statement": "Misheard, accused, and the abuse.",
+    "initial_label": "non-defamatory",
+    "confidence": 0.70,
+    "rationale": "Titling/framing fragment without a subject-verb factual assertion about a specific person. Functions like the Falwell parody or an opinionated headline rather than an actionable factual claim."
+  }
+]

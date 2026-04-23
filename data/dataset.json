@@ -1,0 +1,102 @@
+[
+  {
+    "statement": "Dominion Voting Systems' machines were rigged to flip votes from Trump to Biden in the 2020 election.",
+    "label": "defamatory",
+    "source_note": "Dominion Voting Systems v. Fox News Network (Del. Super. 2023). Fox paid a $787.5M settlement after the court ruled the underlying factual claims were false. https://www.npr.org/2023/04/18/1170339114/fox-news-settles-blockbuster-defamation-lawsuit-with-dominion-voting-systems"
+  },
+  {
+    "statement": "Dominion Voting Systems was tied to Hugo Chavez and paid kickbacks to U.S. politicians.",
+    "label": "defamatory",
+    "source_note": "Dominion v. Fox News, 2023. These specific claims were found false and contributed to the $787.5M settlement. https://www.nbcnews.com/media/fox-news-settles-dominion-defamation-lawsuit-rcna80285"
+  },
+  {
+    "statement": "Smartmatic conspired with the Venezuelan government to rig the 2020 U.S. presidential election.",
+    "label": "defamatory",
+    "source_note": "Smartmatic USA Corp. v. Fox Corp. (N.Y. Sup. Ct., filed 2021, ongoing). Related Newsmax suit settled for ~$40M (2024); Fox conceded falsity of equivalent Dominion claims. https://www.reuters.com/legal/newsmax-settles-defamation-lawsuit-over-2020-election-coverage-2024-09-26/"
+  },
+  {
+    "statement": "The 2012 Sandy Hook Elementary School shooting was a staged hoax and the grieving parents are crisis actors.",
+    "label": "defamatory",
+    "source_note": "Heslin v. Jones (Tex. 2022) and Lafferty v. Jones (Conn. 2022). Juries returned combined verdicts against Alex Jones / InfoWars of roughly $1.5 billion. https://www.npr.org/2025/10/15/nx-s1-5574929/supreme-court-alex-jones-defamation-judgment"
+  },
+  {
+    "statement": "E. Jean Carroll fabricated her rape allegation as a hoax and a 'complete con job' to sell books.",
+    "label": "defamatory",
+    "source_note": "E. Jean Carroll v. Donald J. Trump (S.D.N.Y.). Jury found Trump's Oct. 12, 2022 statement defamatory with actual malice; $5M verdict (2023) and $83.3M verdict (2024). https://www.pbs.org/newshour/politics/appeals-court-upholds-e-jean-carrolls-83-3-million-defamation-judgment-against-trump"
+  },
+  {
+    "statement": "Cardi B is a prostitute, uses cocaine, and has herpes.",
+    "label": "defamatory",
+    "source_note": "Almanzar v. Kebe (N.D. Ga. 2022). Jury found blogger Latasha Kebe (Tasha K) defamed Cardi B on her YouTube channel and awarded ~$4M. https://www.billboard.com/pro/cardi-b-defamation-verdict-tasha-k-upheld-appeals-court/"
+  },
+  {
+    "statement": "Rebel Wilson was a serial liar who fabricated her name, age, and family background to advance her career.",
+    "label": "defamatory",
+    "source_note": "Wilson v. Bauer Media (Sup. Ct. Vic., Australia 2017). AU$4.5M initial verdict (reduced on appeal to AU$600K). https://www.supremecourt.vic.gov.au/news/judgment-handed-down-in-wilson-v-bauer-media-pty-ltd"
+  },
+  {
+    "statement": "Gibson's Bakery is a racist establishment with a history of profiling and assaulting Black customers.",
+    "label": "defamatory",
+    "source_note": "Gibson Bros. v. Oberlin College (Ohio 2019, aff'd 2022). Flyers and a student-senate resolution labeling the bakery 'racist' were found defamatory; Oberlin paid $36.59M. https://en.wikipedia.org/wiki/Gibson%27s_Bakery_v._Oberlin_College"
+  },
+  {
+    "statement": "A wrestling coach lied under oath in a judicial proceeding about an incident at a match.",
+    "label": "defamatory",
+    "source_note": "Milkovich v. Lorain Journal, 497 U.S. 1 (1990). Supreme Court held the column implied a provably false assertion of perjury and was not immunized opinion. https://supreme.justia.com/cases/federal/us/497/1/"
+  },
+  {
+    "statement": "Amber Heard's abuse accusations against Johnny Depp were a hoax and part of a rough-up of the penthouse.",
+    "label": "defamatory",
+    "source_note": "Depp v. Heard counterclaim (Va. 2022). Jury found Adam Waldman's 'hoax' statement, attributed to Depp, defamed Heard and awarded her $2M. https://en.wikipedia.org/wiki/Depp_v._Heard"
+  },
+  {
+    "statement": "Cave rescuer Vernon Unsworth is a 'pedo guy'.",
+    "label": "non-defamatory",
+    "source_note": "Unsworth v. Musk (C.D. Cal. 2019). Jury returned a defense verdict for Elon Musk; the tweet was treated as a hyperbolic insult rather than a factual assertion. https://www.npr.org/2019/12/06/785747858/los-angeles-jury-finds-no-defamation-in-elon-musks-pedo-guy-tweet"
+  },
+  {
+    "statement": "Jerry Falwell's 'first time' was a drunken incestuous encounter with his mother in an outhouse (parody ad).",
+    "label": "non-defamatory",
+    "source_note": "Hustler Magazine v. Falwell, 485 U.S. 46 (1988). SCOTUS held the parody could not reasonably be understood as stating actual facts. https://supreme.justia.com/cases/federal/us/485/46/"
+  },
+  {
+    "statement": "A New York Times editorial linked Sarah Palin's PAC 'crosshairs' map to the shooting of Rep. Gabrielle Giffords.",
+    "label": "non-defamatory",
+    "source_note": "Palin v. New York Times Co. Two juries (2022 and 2025 retrial) returned defense verdicts; judge indicated dismissal for lack of actual malice. https://www.npr.org/2025/04/22/g-s1-62157/new-york-times-alaska-governor-sarah-palin-libel"
+  },
+  {
+    "statement": "A local developer's negotiating tactics with the city amounted to 'blackmail'.",
+    "label": "non-defamatory",
+    "source_note": "Greenbelt Cooperative Publishing Ass'n v. Bresler, 398 U.S. 6 (1970). SCOTUS held the word 'blackmail' in news coverage was rhetorical hyperbole, not an accusation of the crime. https://supreme.justia.com/cases/federal/us/398/6/"
+  },
+  {
+    "statement": "Political science professor Bertell Ollman is an 'outright Marxist' with 'no status in his profession'.",
+    "label": "non-defamatory",
+    "source_note": "Ollman v. Evans, 750 F.2d 970 (D.C. Cir. 1984) (en banc). Column statements held to be constitutionally protected opinion. https://law.justia.com/cases/federal/appellate-courts/F2/750/970/"
+  },
+  {
+    "statement": "Montgomery, Alabama police and state officials violently harassed civil rights demonstrators (paid newspaper ad with minor factual errors).",
+    "label": "non-defamatory",
+    "source_note": "New York Times Co. v. Sullivan, 376 U.S. 254 (1964). Public officials must prove 'actual malice'; minor factual errors did not satisfy that standard. https://www.law.cornell.edu/supremecourt/text/376/254"
+  },
+  {
+    "statement": "Letter carriers who chose not to strike are 'traitors' and 'scabs' with 'rotten principles'.",
+    "label": "non-defamatory",
+    "source_note": "Old Dominion Branch No. 496 v. Austin, 418 U.S. 264 (1974). SCOTUS held these union-newsletter epithets were rhetorical hyperbole in a labor dispute. https://supreme.justia.com/cases/federal/us/418/264/"
+  },
+  {
+    "statement": "The featured restaurant's dishes are expensive, inauthentic, and uniformly unappetizing (published food review).",
+    "label": "non-defamatory",
+    "source_note": "Mr. Chow of New York v. Ste. Jour Azur S.A., 759 F.2d 219 (2d Cir. 1985). Statements in a restaurant review held to be non-actionable opinion. https://casetext.com/case/mr-chow-of-ny-v-ste-jour-azur-sa"
+  },
+  {
+    "statement": "Food Lion supermarket employees routinely rewrap and sell spoiled meat and fish (hidden-camera broadcast).",
+    "label": "non-defamatory",
+    "source_note": "Food Lion, Inc. v. Capital Cities/ABC, Inc., 194 F.3d 505 (4th Cir. 1999). Food Lion dropped the defamation theory and could not recover publication damages; the broadcast's factual claims were treated as substantially true. https://casetext.com/case/food-lion-inc-v-capital-cities-abc-inc-5"
+  },
+  {
+    "statement": "Criticism of Elon Musk's Thai-cave mini-submarine rescue plan as a 'PR stunt' that should be stuck 'where it hurts'.",
+    "label": "non-defamatory",
+    "source_note": "Unsworth v. Musk, 2019. Unsworth's CNN interview comments about Musk were not actionable; opinion/hyperbole. https://www.buzzfeednews.com/article/ryanmac/elon-musk-defamation-verdict-vernon-unsworth"
+  }
+]
