@@ -53,6 +53,17 @@ python -m src.main \
 larger than the 25 MB Whisper upload limit; Agent 3 uses it instead of
 failing.
 
+## Tests
+
+Smoke tests run without an API key and check the shape of the artifacts in
+`data/` (20/10-10 dataset balance, matching statement order between initial
+and reviewed classifications, etc.):
+
+```bash
+pip install -r requirements-dev.txt
+pytest tests/
+```
+
 ## Outputs (all in `--data-dir`)
 
 - `dataset.json` — Agent 1 reference dataset, 20 rows with `statement` / `label` / `source_note`
