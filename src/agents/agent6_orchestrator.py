@@ -56,16 +56,6 @@ def _orchestration_tools() -> List[Dict[str, Any]]:
     ]
 
 
-def _extract_json_array(text: str) -> List[Dict[str, Any]]:
-    fence = re.search(r"```json\s*(.+?)```", text, re.DOTALL)
-    payload = fence.group(1).strip() if fence else text.strip()
-    start = payload.find("[")
-    end = payload.rfind("]")
-    if start == -1 or end == -1:
-        raise ValueError("Response did not contain a JSON array.")
-    return json.loads(payload[start : end + 1])
-
-
 class Orchestrator:
     def __init__(self, data_dir: Path, source_media: Path, fallback_transcript: Optional[Path]):
         self.client = Anthropic()
