@@ -9,7 +9,7 @@ from anthropic import Anthropic
 
 from ..config import ANTHROPIC_FAST_MODEL, ANTHROPIC_MODEL
 from . import agent1_dataset, agent2_audio, agent3_transcribe, agent4_candidates, agent5_classify
-from ._retry import call_with_retry as _call_with_retry
+from ._retry import call_with_retry
 
 
 ORCHESTRATOR_SYSTEM = (
@@ -127,7 +127,7 @@ class Orchestrator:
         tools = _orchestration_tools()
 
         for _ in range(max_turns):
-            resp = _call_with_retry(
+            resp = call_with_retry(
                 self.client,
                 model=ANTHROPIC_MODEL,
                 max_tokens=2000,
@@ -210,7 +210,7 @@ class Orchestrator:
         return reviewed
 
     def _batch_call(self, system: str, user: str, max_tokens: int = 4000) -> str:
-        resp = _call_with_retry(
+        resp = call_with_retry(
             self.client,
             model=ANTHROPIC_FAST_MODEL,
             max_tokens=max_tokens,
